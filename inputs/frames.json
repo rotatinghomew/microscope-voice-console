@@ -1,0 +1,93 @@
+{
+  "camera-scope21": {
+    "camera": "cam-21",
+    "lab": "lab-2",
+    "instrument": "scope-21"
+  },
+  "capture-a": {
+    "request": "take-8",
+    "login": "login-a",
+    "instrument": "scope-21",
+    "camera": "cam-21",
+    "sample": "P-41",
+    "load": "clip-pink",
+    "generation": 15,
+    "command_ref": "motion-39",
+    "target_x_um": 66,
+    "target_y_um": 12,
+    "at": 15
+  },
+  "exposure-a": {
+    "camera": "cam-21",
+    "observation": "frame-031",
+    "request": "take-8",
+    "at": 18,
+    "reported_at": 19,
+    "load": "clip-pink",
+    "generation": 15,
+    "x_um": 66,
+    "y_um": 12,
+    "summary": {
+      "tile": "p41-A",
+      "mean_intensity": 101
+    }
+  },
+  "exposure-a-retry": {
+    "camera": "cam-21",
+    "observation": "frame-031",
+    "request": "take-8",
+    "at": 18,
+    "reported_at": 33,
+    "load": "clip-pink",
+    "generation": 15,
+    "x_um": 66,
+    "y_um": 12,
+    "summary": {
+      "tile": "p41-A",
+      "mean_intensity": 101
+    }
+  },
+  "exposure-a-review": {
+    "camera": "cam-21",
+    "observation": "frame-031",
+    "request": "take-8",
+    "at": 18,
+    "reported_at": 34,
+    "load": "clip-pink",
+    "generation": 15,
+    "x_um": 61,
+    "y_um": 12,
+    "summary": {
+      "tile": "p41-A",
+      "mean_intensity": 101
+    }
+  },
+  "capture-early": {
+    "request": "take-7",
+    "login": "login-a",
+    "instrument": "scope-21",
+    "camera": "cam-21",
+    "sample": "P-41",
+    "load": "clip-pink",
+    "generation": 15,
+    "command_ref": "motion-39",
+    "target_x_um": 66,
+    "target_y_um": 12,
+    "at": 15
+  },
+  "exposure-early": {
+    "camera": "cam-21",
+    "observation": "frame-030",
+    "request": "take-7",
+    "at": 16,
+    "reported_at": 19,
+    "load": "clip-pink",
+    "generation": 15,
+    "x_um": 48,
+    "y_um": 12,
+    "summary": {
+      "tile": "p41-B",
+      "mean_intensity": 87
+    }
+  }
+}

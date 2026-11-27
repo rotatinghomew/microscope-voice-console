@@ -75,7 +75,11 @@
     "generation": 15,
     "command_ref": "motion-39",
     "observation": "executed",
-    "revision": 76
+    "revision": 76,
+    "executed_at": 17,
+    "load": "clip-pink",
+    "x_um": 66,
+    "y_um": 12
   },
   "prior-motion": {
     "instrument": "scope-21",

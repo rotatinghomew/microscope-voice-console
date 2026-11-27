@@ -54,7 +54,7 @@ class ObservationsTest(unittest.TestCase):
                 thread.join(timeout=3)
 
 
-EXPECTED_SOURCES = ['bench', 'console', 'instrument', 'speech']
+EXPECTED_SOURCES = ['bench', 'console', 'frames', 'instrument', 'speech']
 ENDPOINT_SAMPLE = ('console', 'login-a')
 FACTS = [
     ('instrument', 'before', 'instrument', 'instrument', 'loaded', 'instrument', True),
@@ -64,9 +64,9 @@ FACTS = [
     ('console', 'confirm-x', 'command_ref', 'instrument', 'queued', 'command_ref', True),
 ]
 REFERENCES = [
-    ('bench', 'setup', 'records', ['console', 'speech', 'instrument']),
-    ('bench', 'move', 'records', ['console', 'speech', 'instrument']),
+    ('bench', 'setup', 'records', ['console', 'speech', 'instrument', 'frames']),
+    ('bench', 'move', 'records', ['console', 'speech', 'instrument', 'frames']),
     ('bench', 'swap', 'records', ['console', 'instrument']),
-    ('bench', 'reply', 'records', ['instrument']),
+    ('bench', 'reply', 'records', ['instrument', 'frames']),
     ('bench', 'position-check', 'records', ['console', 'speech', 'instrument']),
 ]

@@ -5,7 +5,8 @@
       "login-a",
       "before",
       "neighbor",
-      "utter-focus"
+      "utter-focus",
+      "camera-scope21"
     ],
     "bench_run": "handover"
   },
@@ -16,7 +17,11 @@
       "confirm-x",
       "utter-amb",
       "utter-neighbor",
-      "queued"
+      "queued",
+      "capture-a",
+      "exposure-a",
+      "capture-early",
+      "exposure-early"
     ],
     "bench_run": "handover"
   },
@@ -34,7 +39,9 @@
   "reply": {
     "at": 32,
     "records": [
-      "late"
+      "late",
+      "exposure-a-retry",
+      "exposure-a-review"
     ],
     "bench_run": "handover"
   },

@@ -1,0 +1,80 @@
+{
+  "before": {
+    "instrument": "scope-21",
+    "load": "clip-pink",
+    "generation": 15,
+    "revision": 70,
+    "x_um": 48,
+    "y_um": 12,
+    "x_range_um": [
+      0,
+      70
+    ],
+    "y_range_um": [
+      0,
+      80
+    ],
+    "status": "idle"
+  },
+  "neighbor": {
+    "instrument": "scope-22",
+    "load": "clip-white",
+    "generation": 15,
+    "revision": 70,
+    "x_um": 5,
+    "y_um": 12,
+    "x_range_um": [
+      0,
+      60
+    ],
+    "y_range_um": [
+      0,
+      80
+    ],
+    "status": "idle"
+  },
+  "loaded": {
+    "instrument": "scope-21",
+    "load": "clip-blue",
+    "generation": 16,
+    "revision": 74,
+    "x_um": 48,
+    "y_um": 12,
+    "x_range_um": [
+      0,
+      53
+    ],
+    "y_range_um": [
+      0,
+      80
+    ],
+    "status": "idle"
+  },
+  "queued": {
+    "instrument": "scope-21",
+    "generation": 15,
+    "command_ref": "motion-39",
+    "observation": "accepted",
+    "revision": 71
+  },
+  "stop": {
+    "instrument": "scope-21",
+    "generation": 15,
+    "observation": "fences_new_only",
+    "revision": 72
+  },
+  "unclear": {
+    "instrument": "scope-21",
+    "generation": 15,
+    "command_ref": "motion-39",
+    "observation": "unknown",
+    "revision": 73
+  },
+  "late": {
+    "instrument": "scope-21",
+    "generation": 15,
+    "command_ref": "motion-39",
+    "observation": "executed",
+    "revision": 75
+  }
+}

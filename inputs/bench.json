@@ -1,0 +1,37 @@
+{
+  "setup": {
+    "at": 1,
+    "records": [
+      "login-a",
+      "before",
+      "neighbor",
+      "utter-focus"
+    ]
+  },
+  "move": {
+    "at": 14,
+    "records": [
+      "utter-x",
+      "confirm-x",
+      "utter-amb",
+      "utter-neighbor",
+      "queued"
+    ]
+  },
+  "swap": {
+    "at": 22,
+    "records": [
+      "login-w",
+      "stop",
+      "unclear",
+      "loaded",
+      "login-b"
+    ]
+  },
+  "reply": {
+    "at": 32,
+    "records": [
+      "late"
+    ]
+  }
+}

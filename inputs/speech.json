@@ -1,0 +1,49 @@
+{
+  "utter-focus": {
+    "channel": "mic-A",
+    "certainty": "clear",
+    "candidates": [
+      {
+        "kind": "focus"
+      }
+    ]
+  },
+  "utter-x": {
+    "channel": "mic-A",
+    "certainty": "clear",
+    "candidates": [
+      {
+        "kind": "move",
+        "dx_um": 18,
+        "dy_um": 0
+      }
+    ]
+  },
+  "utter-amb": {
+    "channel": "mic-A",
+    "certainty": "ambiguous",
+    "candidates": [
+      {
+        "kind": "move",
+        "dx_um": 30,
+        "dy_um": 0
+      },
+      {
+        "kind": "move",
+        "dx_um": 13,
+        "dy_um": 0
+      }
+    ]
+  },
+  "utter-neighbor": {
+    "channel": "mic-B",
+    "certainty": "clear",
+    "candidates": [
+      {
+        "kind": "move",
+        "dx_um": 10,
+        "dy_um": 0
+      }
+    ]
+  }
+}

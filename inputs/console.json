@@ -1,0 +1,60 @@
+{
+  "login-a": {
+    "person": "operator-37",
+    "console": "desk-A",
+    "lab": "lab-2",
+    "instruments": [
+      "scope-21",
+      "scope-22"
+    ],
+    "role": "controller",
+    "proof": "console-lab2-903"
+  },
+  "login-b": {
+    "person": "operator-49",
+    "console": "desk-B",
+    "lab": "lab-2",
+    "instruments": [
+      "scope-21"
+    ],
+    "role": "controller",
+    "proof": "console-lab2-904"
+  },
+  "login-w": {
+    "person": "watch-18",
+    "console": "desk-S",
+    "lab": "lab-2",
+    "instruments": [
+      "scope-21"
+    ],
+    "role": "supervisor",
+    "proof": "console-lab2-905"
+  },
+  "confirm-x": {
+    "login": "login-a",
+    "instrument": "scope-21",
+    "load": "clip-pink",
+    "generation": 15,
+    "utterance": "utter-x",
+    "command_ref": "motion-39",
+    "dx_um": 18,
+    "dy_um": 0
+  },
+  "channels": {
+    "lab": "lab-2",
+    "authorized_pairs": [
+      [
+        "desk-A",
+        "mic-A",
+        "scope-21"
+      ],
+      [
+        "desk-B",
+        "mic-B",
+        "scope-21"
+      ]
+    ],
+    "binding_ttl_s": 90,
+    "confirmation_ttl_s": 15
+  }
+}

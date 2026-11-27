@@ -37,7 +37,7 @@
     "instrument": "scope-21",
     "load": "clip-blue",
     "generation": 16,
-    "revision": 74,
+    "revision": 75,
     "x_um": 48,
     "y_um": 12,
     "x_range_um": [
@@ -55,33 +55,33 @@
     "generation": 15,
     "command_ref": "motion-39",
     "observation": "accepted",
-    "revision": 71
+    "revision": 72
   },
   "stop": {
     "instrument": "scope-21",
     "generation": 15,
     "observation": "fences_new_only",
-    "revision": 72
+    "revision": 73
   },
   "unclear": {
     "instrument": "scope-21",
     "generation": 15,
     "command_ref": "motion-39",
     "observation": "unknown",
-    "revision": 73
+    "revision": 74
   },
   "late": {
     "instrument": "scope-21",
     "generation": 15,
     "command_ref": "motion-39",
     "observation": "executed",
-    "revision": 75
+    "revision": 76
   },
   "prior-motion": {
     "instrument": "scope-21",
     "load": "clip-pink",
     "generation": 15,
-    "revision": 70,
+    "revision": 71,
     "x_um": 56,
     "y_um": 12,
     "x_range_um": [

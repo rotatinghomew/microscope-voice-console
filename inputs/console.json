@@ -38,7 +38,10 @@
     "utterance": "utter-x",
     "command_ref": "motion-39",
     "dx_um": 18,
-    "dy_um": 0
+    "dy_um": 0,
+    "shown_revision": 70,
+    "shown_x_um": 66,
+    "shown_y_um": 12
   },
   "channels": {
     "lab": "lab-2",

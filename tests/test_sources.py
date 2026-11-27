@@ -68,4 +68,5 @@ REFERENCES = [
     ('bench', 'move', 'records', ['console', 'speech', 'instrument']),
     ('bench', 'swap', 'records', ['console', 'instrument']),
     ('bench', 'reply', 'records', ['instrument']),
+    ('bench', 'position-check', 'records', ['console', 'speech', 'instrument']),
 ]

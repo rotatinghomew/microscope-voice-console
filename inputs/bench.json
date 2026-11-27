@@ -6,7 +6,8 @@
       "before",
       "neighbor",
       "utter-focus"
-    ]
+    ],
+    "bench_run": "handover"
   },
   "move": {
     "at": 14,
@@ -16,7 +17,8 @@
       "utter-amb",
       "utter-neighbor",
       "queued"
-    ]
+    ],
+    "bench_run": "handover"
   },
   "swap": {
     "at": 22,
@@ -26,12 +28,23 @@
       "unclear",
       "loaded",
       "login-b"
-    ]
+    ],
+    "bench_run": "handover"
   },
   "reply": {
     "at": 32,
     "records": [
       "late"
-    ]
+    ],
+    "bench_run": "handover"
+  },
+  "position-check": {
+    "at": 14,
+    "records": [
+      "utter-x",
+      "confirm-x",
+      "prior-motion"
+    ],
+    "bench_run": "position-change"
   }
 }
